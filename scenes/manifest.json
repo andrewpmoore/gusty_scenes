@@ -71,7 +71,7 @@
   },
   {
     "id": "hongkong",
-    "name": "Hongkong",
+    "name": "Hong Kong",
     "source": "remote",
     "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/hongkong.webp",
     "country": "China",
@@ -101,7 +101,7 @@
   },
   {
     "id": "losangeles",
-    "name": "Losangeles",
+    "name": "Los Angeles",
     "source": "remote",
     "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/losangeles.webp",
     "country": "USA",
