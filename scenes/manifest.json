@@ -220,6 +220,16 @@
     "radiusInKm": 25.0
   },
   {
+    "id": "staugustine",
+    "name": "St. Augustine",
+    "country": "USA",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/staugustine.webp",
+    "lat": 29.8947,
+    "lng": -81.3145,
+    "radiusInKm": 15.0
+  },
+  {
     "id": "stlouis",
     "name": "St. Louis",
     "source": "remote",
