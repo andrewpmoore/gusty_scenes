@@ -288,5 +288,35 @@
     "lat": -6.2088,
     "lng": 106.8456,
     "radiusInKm": 35.0
+  },
+  {
+    "id": "nantes",
+    "name": "Nantes",
+    "country": "France",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/nantes.webp",
+    "lat": 47.216667,
+    "lng": -1.55,
+    "radiusInKm": 20.0
+  },
+  {
+    "id": "wellington",
+    "name": "Wellington",
+    "country": "New Zealand",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/wellington.webp",
+    "lat": -41.2866,
+    "lng": 174.7756,
+    "radiusInKm": 20.0
+  },
+  {
+    "id": "montreal",
+    "name": "Montreal",
+    "country": "Canada",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/montreal.webp",
+    "lat": 45.508822,
+    "lng": -73.554077,
+    "radiusInKm": 35.0
   }
 ]
