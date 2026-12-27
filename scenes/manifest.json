@@ -318,5 +318,28 @@
     "lat": 45.508822,
     "lng": -73.554077,
     "radiusInKm": 35.0
+  },
+  {
+    "id": "greeley",
+    "name": "Greeley",
+    "country": "USA",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/greeley.webp",
+    "lat": 40.4233,
+    "lng": -104.7091,
+    "radiusInKm": 15.0
+  },
+  {
+    "id": "kalinovskoye",
+    "name": "Kalinovskoye",
+    "country": "Russia",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/kalinovskoye.webp",
+    "lat": 44.8667,
+    "lng": 42.9678,
+    "radiusInKm": 10.0,
+    "localizedNames": {
+      "ru": "Калиновское"
+    }
   }
 ]
