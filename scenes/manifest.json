@@ -238,5 +238,55 @@
     "lat": 38.6272,
     "lng": -90.1978,
     "radiusInKm": 25.0
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "country": "Austria",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/vienna.webp",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "radiusInKm": 25.0
+  },
+  {
+    "id": "belgrade",
+    "name": "Belgrade",
+    "country": "Serbia",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/belgrade.webp",
+    "lat": 44.8206,
+    "lng": 20.4622,
+    "radiusInKm": 25.0
+  },
+  {
+    "id": "sapporo",
+    "name": "Sapporo",
+    "country": "Japan",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/sapporo.webp",
+    "lat": 43.0618,
+    "lng": 141.3545,
+    "radiusInKm": 25.0
+  },
+  {
+    "id": "frankfurt",
+    "name": "Frankfurt am Main",
+    "country": "Germany",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/frankfurt.webp",
+    "lat": 50.1109,
+    "lng": 8.6821,
+    "radiusInKm": 25.0
+  },
+  {
+    "id": "jakarta",
+    "name": "Jakarta",
+    "country": "Indonesia",
+    "source": "remote",
+    "thumbnailUrl": "https://andrewpmoore.github.io/gusty_scenes/scenes/jakarta.webp",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "radiusInKm": 35.0
   }
 ]
